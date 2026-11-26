@@ -1,0 +1,29 @@
+{
+  "source": "https://github.com/leanprover/lean4/tree/v4.28.0/src/Std/Tactic/BVDecide/LRAT",
+  "version": "v4.28.0",
+  "purpose": "Review copy of the imported LRAT checker and its soundness proofs. The build uses the pinned Lean toolchain, not this duplicate directory.",
+  "files": {
+    "LICENSE": "8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e",
+    "LRAT/Parser.lean": "14a27d543ae4812102c78fc1850c459b15e5ccb4fc15d3f83f850f7cc2fca0a0",
+    "LRAT/Actions.lean": "68f710eb7c0d7464606e6dbf3a708b820e9b41bcf29b90ded5e94079c3cc4721",
+    "LRAT/Checker.lean": "d9e0376bbcc5e5f677ea963c9591e39984079c1176a360d5f7beeaf6ddcc1c52",
+    "LRAT/Internal/LRATChecker.lean": "29f3dc9c7beca9ac0813a30accb7cbdcb6b8de7eb5533f90c3fa91cf551caceb",
+    "LRAT/Internal/CNF.lean": "bcc67699ed74b0fe7f2a291f2757a3bbfe07d6016959029999de6e056871fff0",
+    "LRAT/Internal/Actions.lean": "097c0188d8c521e07a2651da5bd97ce017645e1c1c1b017ec2314869c7c10c5e",
+    "LRAT/Internal/PosFin.lean": "5471b5cc4061ce316919766d4bdcd1b3a1bd89483fcc316beb0bcd92c361fad6",
+    "LRAT/Internal/Entails.lean": "ca27c77f54a5700bf5f99cda34589f42719ac5d6004adcfe2e2c70f9af9f6233",
+    "LRAT/Internal/Clause.lean": "8c98b8e6aec8ce49117f3833506cf2d12b7adec9a25f98d1eae23d36a5c62b84",
+    "LRAT/Internal/Convert.lean": "e6e1bfb38668506e7aec7ec02a26993cc3c480f5e06b27584f3f9a82a563529f",
+    "LRAT/Internal/Formula.lean": "f235ac251aa361c64d3c75f099a8af24980d6eaf04b7d8c4639b898c748499d6",
+    "LRAT/Internal/Assignment.lean": "3902f90f86b664549c4128b0390d90b370b25eb67b32eb69a2012df8185d3508",
+    "LRAT/Internal/LRATCheckerSound.lean": "9d50b15efd1dbe1ea07a633ba3bd3f96548be793b77463123ee34b6791e4b336",
+    "LRAT/Internal/Formula/Class.lean": "77a86bc4a09801cc1c4f5dd66735aae2176d5506baa875ab5aa3b360457c5fa8",
+    "LRAT/Internal/Formula/RupAddSound.lean": "92e44e81374253fce917d90a7dcbd9df05f65ce2c9698e090a2178e9bf524110",
+    "LRAT/Internal/Formula/Lemmas.lean": "b3312827d530ed9a39998cf4e647711d3b7f0729dba4e5cdc154a33b40c5d8f1",
+    "LRAT/Internal/Formula/RatAddSound.lean": "e6aa0656ad78f6a3a9b7d45fd086c707bdbdaabe872b350e20faa2b126b0ed01",
+    "LRAT/Internal/Formula/RatAddResult.lean": "e0afdb76f09729ffc72bf7841b6b0b4d607949c0d259b4fc24f8a8958173da2d",
+    "LRAT/Internal/Formula/RupAddResult.lean": "1562377a828e81b76fa669b2a41cb88f3e14a758f234a4337b1c9aa124773a99",
+    "LRAT/Internal/Formula/Implementation.lean": "86c4f8faa2f821a9ae6ee288819076d353907e1a713cbe7f210f49601b6ee9dc",
+    "LRAT/Internal/Formula/Instance.lean": "daa90042086fb75e433b9e9f72fa7fb7c1db1e7ab449bf7a85eb00d13c3847d2"
+  }
+}

@@ -1,0 +1,127 @@
+✔ [1457/1631] Built SkyLadder.Graph (732ms)
+✔ [3098/3133] Built SkyLadder.Encode (862ms)
+✔ [3106/3133] Built SkyLadder.ObsDefs (648ms)
+✔ [3107/3133] Built SkyLadder.EnumDefs (690ms)
+✔ [3108/3133] Built SkyLadder.Graph:c.o (737ms)
+✔ [3109/3133] Built SkyLadder.ObsStream (522ms)
+✔ [3110/3133] Built SkyLadder.Encode:c.o (1.2s)
+✔ [3111/3133] Built SkyLadder.EnumFast (625ms)
+✔ [3112/3133] Built SkyLadder.ObsDefs:c.o (692ms)
+✔ [3113/3133] Built SkyLadder.ObsStream:c.o (106ms)
+✔ [3114/3133] Built SkyLadder.EnumDefs:c.o (643ms)
+✔ [3115/3133] Built Main (2.7s)
+✔ [3116/3133] Built Main:c.o (9.3s)
+✔ [3117/3133] Built skycheck:exe (1.1s)
+✔ [3118/3133] Built SkyLadder.Spec (46s)
+⚠ [3119/3133] Built SkyLadder.EncodeSound (48s)
+warning: SkyLadder/EncodeSound.lean:81:105: 'split' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SkyLadder/EncodeSound.lean:81:115: 'omega' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+warning: SkyLadder/EncodeSound.lean:81:105: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SkyLadder/EncodeSound.lean:81:115: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+warning: SkyLadder/EncodeSound.lean:202:19: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵,̵ ̵d̵e̵c̵i̵d̵e̵_̵e̵q̵_̵t̵r̵u̵e̵_̵e̵q̵]̵[̲d̲e̲c̲i̲d̲e̲_̲e̲q̲_̲t̲r̲u̲e̲_̲e̲q̲]̲ at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/EncodeSound.lean:202:37: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.and_eq_true,̵ ̵d̵e̵c̵i̵d̵e̵_̵e̵q̵_̵t̵r̵u̵e̵_̵e̵q̵] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3120/3133] Built SkyLadder.Geometry (19s)
+✔ [3121/3133] Built SkyLadder.PolySound (19s)
+✔ [3122/3133] Built SkyLadder.Reduction (16s)
+✔ [3123/3133] Built SkyLadder.Assembly (15s)
+⚠ [3124/3133] Built SkyLadder.ObsSound (16s)
+warning: SkyLadder/ObsSound.lean:97:15: This simp argument is unused:
+  hn a ha
+
+Hint: Omit it from the simp argument list.
+  simp [v, hn a̵ ̵h̵a̵,̵ ̵h̵n̵ ̵b hb, hn c hc, hn1 a ha, hn1 b hb, hn1 c hc, ho _ _ oab, ho _ _ obc, ho _ _ oac,
+          ho _ _ (orth_comm.1 oab), ho _ _ (orth_comm.1 obc), ho _ _ (orth_comm.1 oac)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/ObsSound.lean:97:24: This simp argument is unused:
+  hn b hb
+
+Hint: Omit it from the simp argument list.
+  simp [v, hn a ha, hn b̵ ̵h̵b̵,̵ ̵h̵n̵ ̵c hc, hn1 a ha, hn1 b hb, hn1 c hc, ho _ _ oab, ho _ _ obc, ho _ _ oac,
+          ho _ _ (orth_comm.1 oab), ho _ _ (orth_comm.1 obc), ho _ _ (orth_comm.1 oac)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/ObsSound.lean:97:33: This simp argument is unused:
+  hn c hc
+
+Hint: Omit it from the simp argument list.
+  simp [v, hn a ha, hn b hb, hn ̵c̵ ̵h̵c̵,̵ ̵h̵n̵1 a ha, hn1 b hb, hn1 c hc, ho _ _ oab, ho _ _ obc, ho _ _ oac,
+          ho _ _ (orth_comm.1 oab), ho _ _ (orth_comm.1 obc), ho _ _ (orth_comm.1 oac)]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/ObsSound.lean:143:57: This simp argument is unused:
+  ← hw
+
+Hint: Omit it from the simp argument list.
+  simp [←̵ ̵h̵w̵,̵ ̵a0, a1, a2]
+
+Note: Simp arguments with `←` have the additional effect of removing the other direction from the simp set, even if the simp argument itself is unused. If the hint above does not work, try replacing `←` with `-` to only get that effect and silence this warning.
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/ObsSound.lean:149:72: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: SkyLadder/ObsSound.lean:224:30: This simp argument is unused:
+  List.find?
+
+Hint: Omit it from the simp argument list.
+  simp [lookD,̵ ̵L̵i̵s̵t̵.̵f̵i̵n̵d̵?̵]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/ObsSound.lean:316:40: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵]̵ ̵at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [3125/3133] Built SkyLadder.Combine (15s)
+warning: SkyLadder/Combine.lean:51:15: This simp argument is unused:
+  List.mem_filter
+
+Hint: Omit it from the simp argument list.
+  simp [̵L̵i̵s̵t̵.̵m̵e̵m̵_̵f̵i̵l̵t̵e̵r̵,̵ ̵L̵i̵s̵t̵.̵m̵e̵m̵_̵r̵a̵n̵g̵e̵]̵[̲L̲i̲s̲t̲.̲m̲e̲m̲_̲r̲a̲n̲g̲e̲]̲
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3126/3133] Built SkyLadder.Enum (40s)
+⚠ [3127/3133] Built SkyLadder.LexSound (41s)
+warning: SkyLadder/LexSound.lean:381:17: This simp argument is unused:
+  Bool.and_eq_true
+
+Hint: Omit it from the simp argument list.
+  simp only [̵B̵o̵o̵l̵.̵a̵n̵d̵_̵e̵q̵_̵t̵r̵u̵e̵,̵ ̵d̵e̵c̵i̵d̵e̵_̵e̵q̵_̵t̵r̵u̵e̵_̵e̵q̵]̵[̲d̲e̲c̲i̲d̲e̲_̲e̲q̲_̲t̲r̲u̲e̲_̲e̲q̲]̲ at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: SkyLadder/LexSound.lean:381:35: This simp argument is unused:
+  decide_eq_true_eq
+
+Hint: Omit it from the simp argument list.
+  simp only [Bool.and_eq_true,̵ ̵d̵e̵c̵i̵d̵e̵_̵e̵q̵_̵t̵r̵u̵e̵_̵e̵q̵] at this
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+✔ [3128/3133] Built SkyLadder.Split (40s)
+✔ [3129/3133] Built SkyLadder.EnumSound (40s)
+✔ [3130/3133] Built SkyLadder.Final (7.6s)
+✔ [3131/3133] Built SkyLadder.LibExtend (6.1s)
+✔ [3132/3133] Built SkyLadder (4.7s)
+Build completed successfully (3133 jobs).

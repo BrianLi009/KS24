@@ -1,0 +1,6 @@
+# Preserve certificate, source and historical-log bytes across Git checkouts.
+* -text
+# These are verbatim source/evidence files, including their original whitespace.
+logs/** whitespace=-blank-at-eol
+lean/SkyLadder/Enum.lean whitespace=-blank-at-eof
+third_party/lean4-lrat/LICENSE whitespace=-blank-at-eof

@@ -1,0 +1,31 @@
+Verifying selected input hashes...
+Running enum01-0
+Accepted enum01-0
+Running enum02-0
+Accepted enum02-0
+Running enum03-0
+Accepted enum03-0
+Running enum04-0
+Accepted enum04-0
+Running enum05-0
+Accepted enum05-0
+Running enum06-0
+Accepted enum06-0
+Accepted 6 / 103 jobs in the complete plan.
+Partial recheck only; this does not establish acceptance of the complete package.
+
+Verifying selected input hashes...
+Running order01
+Accepted order01
+Running order02
+Accepted order02
+Running order03
+Accepted order03
+Running order04
+Accepted order04
+Running order05
+Accepted order05
+Running order06
+Accepted order06
+Accepted 6 / 103 jobs in the complete plan.
+Partial recheck only; this does not establish acceptance of the complete package.

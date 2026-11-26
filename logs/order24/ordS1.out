@@ -1,0 +1,3 @@
+orderS 24 part 1/35: structures=49964 checked=49963 failed=0 missing=1 ok=false
+first failure: no certificate for 1 structures
+exit 1

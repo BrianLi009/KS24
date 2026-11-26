@@ -1,0 +1,4 @@
+cube part 4/12: only cubes with index ≡ 4 (mod 12)
+orderS 24 part 0/35: structures=49964 checked=1 failed=0 missing=49963 ok=false
+first failure: no certificate for 49963 structures
+exit 1

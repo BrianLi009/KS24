@@ -1,0 +1,47 @@
+% Lean blueprint of the certified bound (lean/SkyLadder). Arrows point from a result to the results that use it.
+\begin{tikzpicture}[x=1cm,y=1cm,
+  thm/.style={draw, rounded corners=2pt, fill=trustc, align=center, font=\scriptsize, inner sep=2.5pt, minimum height=7mm},
+  stm/.style={draw, very thick, fill=white, align=center, font=\scriptsize, inner sep=3pt, minimum height=7mm},
+  crt/.style={draw, dashed, rounded corners=2pt, fill=toolc, align=center, font=\scriptsize, inner sep=2.5pt, minimum height=7mm},
+  core/.style={draw, rounded corners=2pt, fill=humanc, align=center, font=\scriptsize, inner sep=2.5pt, minimum height=7mm},
+  u/.style={-{Stealth[length=1.6mm]}, semithick, black!70}]
+\newcommand{\fl}[1]{\\[-1pt]{\tiny\ttfamily #1}}
+% statement and assembly
+\node[stm]  (stmt) at (6.6,9.3) {\ttfamily NoKSUpTo 24\fl{Spec.lean}};
+\node[thm]  (ext)  at (6.6,8.2) {\ttfamily noKS\_of\_certified\_extended\fl{LibExtend.lean}};
+\node[thm]  (all)  at (3.6,7.1) {\ttfamily noKS\_of\_all\_certified\fl{Final.lean}};
+\node[thm]  (app)  at (10.4,7.1) {\ttfamily orderCertified\_append\fl{LibExtend.lean}};
+\node[thm]  (lib)  at (1.2,6.0) {\ttfamily lib\_sound\fl{ObsSound.lean}};
+\node[thm]  (cert) at (5.4,6.0) {\ttfamily noKS\_of\_certified\fl{Final.lean}};
+\node[thm]  (comb) at (3.6,4.9) {\ttfamily noKS\_of\_comb\fl{Assembly.lean}\\[-1pt]\tiny induction on $|V|$};
+\node[thm]  (ord)  at (8.4,4.9) {\ttfamily combOrder\_of\_certified,\\ \ttfamily combOrder\_of\_sym\fl{Final.lean, Split.lean}};
+% geometry and obstructions
+\node[thm]  (obs)  at (1.2,4.9) {\ttfamily obsCheck\_sound\fl{ObsSound.lean}};
+\node[thm]  (poly) at (-0.1,3.6) {\ttfamily derive\_sound, evP\_*\fl{ObsSound, PolySound}};
+\node[thm]  (red)  at (3.6,3.6) {\ttfamily reduce\fl{Reduction.lean}\\[-1pt]\tiny squarefree, deg${}\ge3$, in triangle};
+\node[thm]  (geo)  at (3.6,2.4) {\ttfamily common\_perp\fl{Geometry.lean (Mathlib)}};
+% enumeration and per-structure checks
+\node[thm]  (enum) at (6.6,3.6) {\ttfamily enumComplete\_of,\\ \ttfamily enumCheckF\_eq\fl{EnumSound, EnumFast}};
+\node[thm]  (sym)  at (9.6,3.6) {\ttfamily checkSym\_sound\fl{LexSound.lean}\\[-1pt]\tiny lex-leader under Aut};
+\node[thm]  (spl)  at (12.4,3.6) {\ttfamily checkSymSplit\_sound\fl{Split.lean}\\[-1pt]\tiny cubes cover all cases};
+\node[thm]  (cnf)  at (8.9,2.4) {\ttfamily fullCNF\_sat, clause\_sound\fl{LexSound, EncodeSound}};
+\node[core] (lrat) at (13.1,2.4) {\ttfamily LRAT.check\_sound\fl{Lean core (verified)}};
+% certificates (per order; produced by untrusted tools)
+\node[crt]  (cl)   at (1.2,0.9) {library certificates\\ \tiny $L^\ast$ (1{,}105), $+2$ for $L^{\ast\ast}$};
+\node[crt]  (ce)   at (6.6,0.9) {enumeration witness $E_n$\\ \tiny levels + permutations};
+\node[crt]  (cs)   at (11.0,0.9) {per-structure certificates $C_n$\\ \tiny clause witnesses, generators, cubes};
+\node[crt]  (cd)   at (15.0,0.9) {CaDiCaL\\ \tiny LRAT regenerated\\[-1pt]\tiny traces not archived};
+% edges
+\draw[u] (ext) -- node[right, font=\tiny, align=left] {compiled checks + log assembly\\(trusted runtime boundary)} (stmt);
+\draw[u] (all) -- (ext); \draw[u] (app) -- (ext);
+\draw[u] (lib) -- (all); \draw[u] (cert) -- (all);
+\draw[u] (comb) -- (cert); \draw[u] (ord) -- (cert);
+\draw[u] (obs) -- (lib); \draw[u] (poly) -- (obs); \draw[u] (geo.west) -| (poly.south);
+\draw[u] (red) -- (comb); \draw[u] (geo) -- (red);
+\draw[u] (enum) -- (ord); \draw[u] (sym) -- (ord); \draw[u] (spl) -- (ord);
+\draw[u] (cnf) -- (sym); \draw[u] (cnf) -- (spl); \draw[u] (lrat) -- (sym); \draw[u] (lrat) -- (spl);
+\draw[u, dashed] (cl) -- node[left, font=\tiny]{\ttfamily obsCheck} (poly.south -| cl.north);
+\draw[u, dashed] (ce) -- node[left, font=\tiny]{\ttfamily enumCheckF} (enum);
+\draw[u, dashed] (cs.north) -- node[left, font=\tiny, pos=.35]{\ttfamily checkSym(Split)} (cnf.south -| cs.north);
+\draw[u, dashed] (cd.north) |- (lrat.east);
+\end{tikzpicture}

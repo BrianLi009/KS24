@@ -1,0 +1,559 @@
+{
+  "format": 1,
+  "nodes": [
+    {
+      "id": "stmt",
+      "label": "NoKSUpTo 24",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Spec.lean",
+          "symbols": [
+            "NoKSUpTo",
+            "IsKS"
+          ]
+        }
+      ],
+      "evidence": [
+        "docs/TRUST.md",
+        "audit/coverage.json"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": "Numerical computer-assisted conclusion; runtime evaluation and log assembly remain explicit hypotheses, not a closed instantiated kernel proof."
+    },
+    {
+      "id": "ext",
+      "label": "noKS_of_certified_extended",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/LibExtend.lean",
+          "symbols": [
+            "noKS_of_certified_extended"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/lean-axioms.log",
+        "audit/coverage.json",
+        "docs/TRUST.md"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": "Instantiate the general implication conceptually with M=23 and N=24 after the required checks."
+    },
+    {
+      "id": "all",
+      "label": "noKS_of_all_certified",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Final.lean",
+          "symbols": [
+            "noKS_of_all_certified"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/lean-axioms.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "app",
+      "label": "orderCertified_append",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/LibExtend.lean",
+          "symbols": [
+            "orderCertified_append",
+            "allCheckedSym_append"
+          ]
+        }
+      ],
+      "evidence": [
+        "data/obstructions/libstar.txt",
+        "data/obstructions/libstarstar.txt",
+        "audit/coverage.json"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "lib",
+      "label": "lib_sound",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/ObsSound.lean",
+          "symbols": [
+            "lib_sound"
+          ]
+        }
+      ],
+      "evidence": [
+        "logs/libstar_obsS.log",
+        "logs/order24/obs1105.log",
+        "logs/order24/obs1106.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "cert",
+      "label": "noKS_of_certified",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Final.lean",
+          "symbols": [
+            "noKS_of_certified",
+            "combOrder_zero"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/lean-axioms.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "comb",
+      "label": "noKS_of_comb",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Assembly.lean",
+          "symbols": [
+            "noKS_of_comb"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/lean-build.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "ord",
+      "label": "combOrder_of_certified; combOrder_of_sym",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Final.lean",
+          "symbols": [
+            "combOrder_of_certified"
+          ]
+        },
+        {
+          "path": "lean/SkyLadder/Split.lean",
+          "symbols": [
+            "combOrder_of_sym"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/coverage.json",
+        "scripts/verify.py"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "obs",
+      "label": "obsCheck_sound",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/ObsSound.lean",
+          "symbols": [
+            "obsCheck_sound"
+          ]
+        },
+        {
+          "path": "lean/SkyLadder/ObsStream.lean",
+          "symbols": [
+            "obsCheck_of_cases"
+          ]
+        }
+      ],
+      "evidence": [
+        "logs/libstar_obsS.log",
+        "logs/order24/obs1105.log",
+        "logs/order24/obs1106.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "poly",
+      "label": "derive_sound; evP_*",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/ObsSound.lean",
+          "symbols": [
+            "derive_sound"
+          ]
+        },
+        {
+          "path": "lean/SkyLadder/PolySound.lean",
+          "symbols": [
+            "evP_norm",
+            "evP_mul"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/lean-build.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "red",
+      "label": "reduce",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Reduction.lean",
+          "symbols": [
+            "reduce"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/lean-build.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "geo",
+      "label": "common_perp",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Geometry.lean",
+          "symbols": [
+            "common_perp"
+          ]
+        }
+      ],
+      "evidence": [
+        "lean/lake-manifest.json",
+        "audit/lean-build.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": "Local theorem source included; imported Mathlib foundations are pinned external dependencies."
+    },
+    {
+      "id": "enum",
+      "label": "enumComplete_of; enumCheckF_eq",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/EnumSound.lean",
+          "symbols": [
+            "enumComplete_of"
+          ]
+        },
+        {
+          "path": "lean/SkyLadder/EnumFast.lean",
+          "symbols": [
+            "enumCheckF_eq",
+            "structOKF_eq",
+            "enumCheck_of_structs"
+          ]
+        }
+      ],
+      "evidence": [
+        "audit/coverage.json",
+        "logs/order24/enumS0.out",
+        "logs/order24/enumS1.out"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "sym",
+      "label": "checkSym_sound",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/LexSound.lean",
+          "symbols": [
+            "checkSym_sound"
+          ]
+        }
+      ],
+      "evidence": [
+        "logs/orderS_1_21.log",
+        "logs/orderS_22.log",
+        "logs/orderS_23.log",
+        "audit/coverage.json"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "spl",
+      "label": "checkSymSplit_sound",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/Split.lean",
+          "symbols": [
+            "checkSymSplit_sound",
+            "unsat_of_cubes"
+          ]
+        }
+      ],
+      "evidence": [
+        "data/order24/hard/s8.cert",
+        "logs/order24/ordS0_s8_k0.out",
+        "audit/coverage.json"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "cnf",
+      "label": "fullCNF_sat; clause_sound",
+      "proofs": [
+        {
+          "path": "lean/SkyLadder/LexSound.lean",
+          "symbols": [
+            "fullCNF_sat"
+          ]
+        },
+        {
+          "path": "lean/SkyLadder/EncodeSound.lean",
+          "symbols": [
+            "clause_sound",
+            "check_sound"
+          ]
+        }
+      ],
+      "evidence": [
+        "lean/Main.lean",
+        "audit/lean-build.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "lrat",
+      "label": "LRAT.check_sound",
+      "proofs": [
+        {
+          "path": "third_party/lean4-lrat/LRAT/Checker.lean",
+          "symbols": [
+            "check_sound"
+          ]
+        },
+        {
+          "path": "third_party/lean4-lrat/LRAT/Internal/LRATCheckerSound.lean",
+          "symbols": [
+            "theorem"
+          ]
+        }
+      ],
+      "evidence": [
+        "third_party/lean4-lrat/SOURCE.json",
+        "third_party/lean4-lrat/LICENSE",
+        "lean/lean-toolchain",
+        "audit/lean-axioms.log"
+      ],
+      "inputs": [],
+      "assets": [],
+      "note": ""
+    },
+    {
+      "id": "cl",
+      "label": "Library certificates",
+      "proofs": [],
+      "evidence": [
+        "data/obstructions/libstar.txt",
+        "data/obstructions/libstarstar.txt",
+        "data/obstructions/certs/1105.cert",
+        "data/obstructions/certs/1106.cert",
+        "logs/libstar_obsS.log",
+        "logs/order24/obs1105.log",
+        "logs/order24/obs1106.log"
+      ],
+      "inputs": [
+        "obstructions/libstar.cert"
+      ],
+      "assets": [
+        "libstar.cert.zst"
+      ],
+      "note": ""
+    },
+    {
+      "id": "ce",
+      "label": "Enumeration levels and permutation witnesses",
+      "proofs": [],
+      "evidence": [
+        "logs/order1/enum.out",
+        "logs/order2/enum.out",
+        "logs/order3/enum.out",
+        "logs/order4/enum.out",
+        "logs/order5/enum.out",
+        "logs/order6/enum.out",
+        "logs/order7/enum.out",
+        "logs/order8/enum.out",
+        "logs/order9/enum.out",
+        "logs/order10/enum.out",
+        "logs/order11/enum.out",
+        "logs/order12/enum.out",
+        "logs/order13/enum.out",
+        "logs/order14/enum.out",
+        "logs/order15/enum.out",
+        "logs/order16/enum.out",
+        "logs/order17/enum.out",
+        "logs/order18/enum.out",
+        "logs/order19/enum.out",
+        "logs/order20/enum.out",
+        "logs/order21/enum.out",
+        "logs/order22/enum.out",
+        "logs/order23/enum.out",
+        "logs/order24/enumS0.out",
+        "logs/order24/enumS1.out",
+        "audit/coverage.json"
+      ],
+      "inputs": [
+        "orders/1/e1.levels",
+        "orders/1/e1.wits",
+        "orders/2/e2.levels",
+        "orders/2/e2.wits",
+        "orders/3/e3.levels",
+        "orders/3/e3.wits",
+        "orders/4/e4.levels",
+        "orders/4/e4.wits",
+        "orders/5/e5.levels",
+        "orders/5/e5.wits",
+        "orders/6/e6.levels",
+        "orders/6/e6.wits",
+        "orders/7/e7.levels",
+        "orders/7/e7.wits",
+        "orders/8/e8.levels",
+        "orders/8/e8.wits",
+        "orders/9/e9.levels",
+        "orders/9/e9.wits",
+        "orders/10/e10.levels",
+        "orders/10/e10.wits",
+        "orders/11/e11.levels",
+        "orders/11/e11.wits",
+        "orders/12/e12.levels",
+        "orders/12/e12.wits",
+        "orders/13/e13.levels",
+        "orders/13/e13.wits",
+        "orders/14/e14.levels",
+        "orders/14/e14.wits",
+        "orders/15/e15.levels",
+        "orders/15/e15.wits",
+        "orders/16/e16.levels",
+        "orders/16/e16.wits",
+        "orders/17/e17.levels",
+        "orders/17/e17.wits",
+        "orders/18/e18.levels",
+        "orders/18/e18.wits",
+        "orders/19/e19.levels",
+        "orders/19/e19.wits",
+        "orders/20/e20.levels",
+        "orders/20/e20.wits",
+        "orders/21/e21.levels",
+        "orders/21/e21.wits",
+        "orders/22/e22.levels",
+        "orders/22/e22.wits",
+        "orders/23/e23.levels",
+        "orders/23/e23.wits",
+        "orders/24/e24.levels",
+        "orders/24/e24.wits"
+      ],
+      "assets": [
+        "orders-01-22.tar.zst",
+        "order-23.tar.zst",
+        "order-24.tar.zst",
+        "e24.wits.zst"
+      ],
+      "note": ""
+    },
+    {
+      "id": "cs",
+      "label": "Per-structure clause, symmetry and cube certificates",
+      "proofs": [],
+      "evidence": [
+        "data/order24/hard",
+        "logs",
+        "audit/coverage.json",
+        "docs/COVERAGE.md"
+      ],
+      "inputs": [
+        "orders/1/c1.cert",
+        "orders/2/c2.cert",
+        "orders/3/c3.cert",
+        "orders/4/c4.cert",
+        "orders/5/c5.cert",
+        "orders/6/c6.cert",
+        "orders/7/c7.cert",
+        "orders/8/c8.cert",
+        "orders/9/c9.cert",
+        "orders/10/c10.cert",
+        "orders/11/c11.cert",
+        "orders/12/c12.cert",
+        "orders/13/c13.cert",
+        "orders/14/c14.cert",
+        "orders/15/c15.cert",
+        "orders/16/c16.cert",
+        "orders/17/c17.cert",
+        "orders/18/c18.cert",
+        "orders/19/c19.cert",
+        "orders/20/c20s.cert",
+        "orders/21/c21.cert",
+        "orders/22/c22s.cert",
+        "orders/23/c23s.cert",
+        "orders/23/c23k.cert",
+        "orders/24/c24all.cert"
+      ],
+      "assets": [
+        "orders-01-22.tar.zst",
+        "order-23.tar.zst",
+        "order-24.tar.zst"
+      ],
+      "note": ""
+    },
+    {
+      "id": "cd",
+      "label": "CaDiCaL and LRAT proof generation",
+      "proofs": [],
+      "evidence": [
+        "lean/Main.lean",
+        "docs/VERIFY.md",
+        "manifests/supporting-assets.json",
+        "logs",
+        "docs/TRUST.md"
+      ],
+      "inputs": [],
+      "assets": [
+        "cadical-c607304.tar.gz"
+      ],
+      "note": "Pinned upstream solver source is a release asset. Historical acceptance logs survive; individual LRAT traces do not. Rechecking regenerates and validates them. No retained-trace claim is made."
+    }
+  ],
+  "runtime_boundary": {
+    "evidence": [
+      "lean/Main.lean",
+      "scripts/audit_coverage.py",
+      "scripts/verify.py",
+      "audit/coverage.json",
+      "docs/TRUST.md"
+    ],
+    "note": "Trusted faithful compiled execution, input reading and external aggregation of the separate runs."
+  }
+}

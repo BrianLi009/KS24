@@ -1,0 +1,741 @@
+{
+  "format": 1,
+  "release": "v1.0.0",
+  "repository": "BrianLi009/KS24",
+  "recorded_date": "2026-11-26",
+  "assets": [
+    {
+      "name": "orders-01-22.tar.zst",
+      "kind": "tar.zst",
+      "bytes": 54067828,
+      "sha256": "f4ad41e9f2dab42b86e110540446a88ac0b28dc42330705f0cb2bd7e97680d04",
+      "members": [
+        "orders/1/e1.levels",
+        "orders/1/e1.wits",
+        "orders/1/final1.txt",
+        "orders/1/c1.cert",
+        "orders/2/e2.levels",
+        "orders/2/e2.wits",
+        "orders/2/final2.txt",
+        "orders/2/c2.cert",
+        "orders/3/e3.levels",
+        "orders/3/e3.wits",
+        "orders/3/final3.txt",
+        "orders/3/c3.cert",
+        "orders/4/e4.levels",
+        "orders/4/e4.wits",
+        "orders/4/final4.txt",
+        "orders/4/c4.cert",
+        "orders/5/e5.levels",
+        "orders/5/e5.wits",
+        "orders/5/final5.txt",
+        "orders/5/c5.cert",
+        "orders/6/e6.levels",
+        "orders/6/e6.wits",
+        "orders/6/final6.txt",
+        "orders/6/c6.cert",
+        "orders/7/e7.levels",
+        "orders/7/e7.wits",
+        "orders/7/final7.txt",
+        "orders/7/c7.cert",
+        "orders/8/e8.levels",
+        "orders/8/e8.wits",
+        "orders/8/final8.txt",
+        "orders/8/c8.cert",
+        "orders/9/e9.levels",
+        "orders/9/e9.wits",
+        "orders/9/final9.txt",
+        "orders/9/c9.cert",
+        "orders/10/e10.levels",
+        "orders/10/e10.wits",
+        "orders/10/final10.txt",
+        "orders/10/c10.cert",
+        "orders/11/e11.levels",
+        "orders/11/e11.wits",
+        "orders/11/final11.txt",
+        "orders/11/c11.cert",
+        "orders/12/e12.levels",
+        "orders/12/e12.wits",
+        "orders/12/final12.txt",
+        "orders/12/c12.cert",
+        "orders/13/e13.levels",
+        "orders/13/e13.wits",
+        "orders/13/final13.txt",
+        "orders/13/c13.cert",
+        "orders/14/e14.levels",
+        "orders/14/e14.wits",
+        "orders/14/final14.txt",
+        "orders/14/c14.cert",
+        "orders/15/e15.levels",
+        "orders/15/e15.wits",
+        "orders/15/final15.txt",
+        "orders/15/c15.cert",
+        "orders/16/e16.levels",
+        "orders/16/e16.wits",
+        "orders/16/final16.txt",
+        "orders/16/c16.cert",
+        "orders/17/e17.levels",
+        "orders/17/e17.wits",
+        "orders/17/final17.txt",
+        "orders/17/c17.cert",
+        "orders/18/e18.levels",
+        "orders/18/e18.wits",
+        "orders/18/final18.txt",
+        "orders/18/c18.cert",
+        "orders/19/e19.levels",
+        "orders/19/e19.wits",
+        "orders/19/final19.txt",
+        "orders/19/c19.cert",
+        "orders/20/e20.levels",
+        "orders/20/e20.wits",
+        "orders/20/final20.txt",
+        "orders/20/c20s.cert",
+        "orders/21/e21.levels",
+        "orders/21/e21.wits",
+        "orders/21/final21.txt",
+        "orders/21/c21.cert",
+        "orders/22/e22.levels",
+        "orders/22/e22.wits",
+        "orders/22/final22.txt",
+        "orders/22/c22s.cert"
+      ],
+      "url": "https://github.com/BrianLi009/KS24/releases/download/v1.0.0/orders-01-22.tar.zst"
+    },
+    {
+      "name": "order-23.tar.zst",
+      "kind": "tar.zst",
+      "bytes": 195040517,
+      "sha256": "bd0bf980d3635e1f838c90e4f01d9ed7eca20ab9e4540fcaa72609ad66fe8367",
+      "members": [
+        "orders/23/e23.levels",
+        "orders/23/e23.wits",
+        "orders/23/final23.txt",
+        "orders/23/c23s.cert",
+        "orders/23/c23k.cert"
+      ],
+      "url": "https://github.com/BrianLi009/KS24/releases/download/v1.0.0/order-23.tar.zst"
+    },
+    {
+      "name": "order-24.tar.zst",
+      "kind": "tar.zst",
+      "bytes": 212958882,
+      "sha256": "2c20c900594b5bf6c4d2dafa9861929f1755cc6ba822e909760c1d2c02526b3b",
+      "members": [
+        "orders/24/e24.levels",
+        "orders/24/final24.txt",
+        "orders/24/c24all.cert"
+      ],
+      "url": "https://github.com/BrianLi009/KS24/releases/download/v1.0.0/order-24.tar.zst"
+    },
+    {
+      "name": "e24.wits.zst",
+      "kind": "zst",
+      "bytes": 730933652,
+      "sha256": "ddb4f617dbaebadd8f9f30918ca6d4e173931b5ba22ca726b57765bc704de3c3",
+      "members": [
+        "orders/24/e24.wits"
+      ],
+      "url": "https://github.com/BrianLi009/KS24/releases/download/v1.0.0/e24.wits.zst"
+    },
+    {
+      "name": "libstar.cert.zst",
+      "kind": "zst",
+      "bytes": 78837990,
+      "sha256": "a63df067c6835ee1ecae11bc965af507b07c95e7987bd76e9ea94927a770c0a4",
+      "members": [
+        "obstructions/libstar.cert"
+      ],
+      "url": "https://github.com/BrianLi009/KS24/releases/download/v1.0.0/libstar.cert.zst"
+    }
+  ],
+  "files": [
+    {
+      "path": "orders/1/e1.levels",
+      "bytes": 4,
+      "sha256": "a5b275c36af5de98b59aa1f84c847f9c3ce298960ea8e2facf9f3a56b5ef03c3",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/1/e1.wits",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/1/final1.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/1/c1.cert",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/2/e2.levels",
+      "bytes": 4,
+      "sha256": "a5b275c36af5de98b59aa1f84c847f9c3ce298960ea8e2facf9f3a56b5ef03c3",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/2/e2.wits",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/2/final2.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/2/c2.cert",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/3/e3.levels",
+      "bytes": 14,
+      "sha256": "a9ace3a8f68664f55e922f325151b888f3d7c8e8d223b428d9a23cca31fe36cd",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/3/e3.wits",
+      "bytes": 20,
+      "sha256": "b19a31ea493290ea71f1d22449f96ce8c7c9ad64e58ea8a0825591d026ffca92",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/3/final3.txt",
+      "bytes": 8,
+      "sha256": "f78b5a0579f2389895c94049d498327fbb114b39d71b8e7055fbeec81061be8a",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/3/c3.cert",
+      "bytes": 16,
+      "sha256": "cb2479d4bbfc4a8345d2fdae05c85ebf08a2b2f849ad9a247a2fa7c415ac14c3",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/4/e4.levels",
+      "bytes": 14,
+      "sha256": "a9ace3a8f68664f55e922f325151b888f3d7c8e8d223b428d9a23cca31fe36cd",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/4/e4.wits",
+      "bytes": 88,
+      "sha256": "1baace7f4601086781d4b089efbd35864e51e72ac8566cbbb8c73ca08d782b3c",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/4/final4.txt",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/4/c4.cert",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/5/e5.levels",
+      "bytes": 30,
+      "sha256": "9945143ababa5068ea5f154ef98253dfa68fc2e700ebd664f7be0b6e07b2edcc",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/5/e5.wits",
+      "bytes": 312,
+      "sha256": "194bf709b6a028ce780e94006b0ef77edb5299ac6c9c36da41faa7e0f4fb8d9d",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/5/final5.txt",
+      "bytes": 14,
+      "sha256": "c68dc2d9069d39854eae94f48f92d87eaf729ec0802f59e1fe5f456622d34fec",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/5/c5.cert",
+      "bytes": 22,
+      "sha256": "d17502560ee84ee54a7933b39089ff658316072fb38c61b1f079f8ae92794db2",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/6/e6.levels",
+      "bytes": 46,
+      "sha256": "157e30036879500e9c7fa3f86d104beef78dd56ac795345ae78c7e0587c5dbd2",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/6/e6.wits",
+      "bytes": 780,
+      "sha256": "b53195219236120a0e2918797ea7a0f5c9cd51b0e12b7291fda4a5de806d83c1",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/6/final6.txt",
+      "bytes": 14,
+      "sha256": "d191ebb9d281c0329863fcb7bd4aca92dc28febf62fc50a6100094abc3188aba",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/6/c6.cert",
+      "bytes": 130,
+      "sha256": "4050a7378b6ba9aa8a995dd7ab63356623c193a3a34cad12854b31a6981dd593",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/7/e7.levels",
+      "bytes": 90,
+      "sha256": "906977086738d71aa84a2c262c3ae23a339b4ebff86fc08951d971737276aada",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/7/e7.wits",
+      "bytes": 1988,
+      "sha256": "9a304f05de8ef4d11ebeb345f5d4cf6bb251c5a22f119738b5a4ff33b88e8e6e",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/7/final7.txt",
+      "bytes": 40,
+      "sha256": "5dff7c054051f08f40c887f24e71f863101ee4dee750906f773fe90a01cb6c32",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/7/c7.cert",
+      "bytes": 57,
+      "sha256": "6a47611455a520bc0392baa70e959006a6f49e656d5006b0b152e46257a95276",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/8/e8.levels",
+      "bytes": 112,
+      "sha256": "1b4609c2d06367b8799337427246f81f6c620427a306504f8b398be290d56ec7",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/8/e8.wits",
+      "bytes": 4080,
+      "sha256": "6c3ced63cf7e269294e7856e75051c05bffd60c8433be700b6713605841e794d",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/8/final8.txt",
+      "bytes": 20,
+      "sha256": "2341381c7661ea8b068bab88a6d76c7599c24c50b6158626430ecfe0d3023b9b",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/8/c8.cert",
+      "bytes": 189,
+      "sha256": "21953730715bdd96776bff9850efdcbca184f8ea399d55c3ced3067374155c63",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/9/e9.levels",
+      "bytes": 246,
+      "sha256": "fd684196839699975c64135b96250d0fa8017b1aa5d7443eb80b7ca228166981",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/9/e9.wits",
+      "bytes": 9120,
+      "sha256": "22b9f6578145c871ee3560f43a70d9bf1c9dc56a922c989f14e8764a6b0e5493",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/9/final9.txt",
+      "bytes": 124,
+      "sha256": "70eb2adcf4753d7448c07711200c61b85890650913e7d13c07f8dce1008839ab",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/9/c9.cert",
+      "bytes": 467,
+      "sha256": "69efc04fe2b2b4b7bb2f2e4cd50ea39556a7c6bd77ed4212a6afdd3f96d85def",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/10/e10.levels",
+      "bytes": 364,
+      "sha256": "f9f4cc87233f2c01966df9e762f0e5fffef9b25d9faed3912850f51115d26fc1",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/10/e10.wits",
+      "bytes": 16796,
+      "sha256": "f4bb0250c2bfd9a809e49db9403a102340de29c5a70f1580611f6a6f80af81b7",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/10/final10.txt",
+      "bytes": 110,
+      "sha256": "b3a3d5156c5d0f8f2c91ba7d36834ed59d4b0934c0f2ba0f608abae0aa0cee8a",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/10/c10.cert",
+      "bytes": 984,
+      "sha256": "c94a7f66dd5910ff777ea83fa74e8a1a18e207949ea9d451c9be086bae0ab9f5",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/11/e11.levels",
+      "bytes": 673,
+      "sha256": "31ba7c76204233f612d65f538e540cb336483ac305d86ac266a187de06f2b651",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/11/e11.wits",
+      "bytes": 34550,
+      "sha256": "33a666aa98791175f3a1d1116a5a21ce44325f18a7f23fa297cdd4503f256181",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/11/final11.txt",
+      "bytes": 291,
+      "sha256": "3f7b4607a8a02f8039b2b3d8f9654f3d64c2b981c3dfa85ad6c4f43f3bc8b71e",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/11/c11.cert",
+      "bytes": 876,
+      "sha256": "16cf53d3fa15c4b939d2a6daead5a132e1f019d8a85ca8bb7f61dfe4c602acbd",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/12/e12.levels",
+      "bytes": 1045,
+      "sha256": "aa69e4396ad67a458e65e45fee6b1f072c68c980fcf84ab6af71be49668b17b5",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/12/e12.wits",
+      "bytes": 67828,
+      "sha256": "2b9733eaa69de51997467c08d6555e2bacee9dc563c46fb866946988cd4233c1",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/12/final12.txt",
+      "bytes": 352,
+      "sha256": "2e3294cfd52d0c2ec835f0dfb17ec6289ffac83a31eb968978fe80f90b81058e",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/12/c12.cert",
+      "bytes": 3868,
+      "sha256": "5f9b2dbed0f88336e86f68b44cc6ab012b41d3b7a30ec3c07f3162c4d8f6f3a7",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/13/e13.levels",
+      "bytes": 2119,
+      "sha256": "5e21ad1a162583fc03a16e1a13a5be955e3342e3d6feb09e633fbc9134083f48",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/13/e13.wits",
+      "bytes": 133910,
+      "sha256": "70a47c6c75692cce803be1491477a38349dca918daaba6fedfcf95d8f869ae9a",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/13/final13.txt",
+      "bytes": 1024,
+      "sha256": "bb7e613db4a4cabc5ecbf12ff5e2448159a2e773091913668e3656628b0f3199",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/13/c13.cert",
+      "bytes": 5208,
+      "sha256": "3db0a3315ffc150a6b159b197b78ec24d13b67c50e304eacba3bfa33ad6a0897",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/14/e14.levels",
+      "bytes": 3588,
+      "sha256": "3cde3de69c986ff82c80641a575fa4653ab6cdd2f4bee3c71f497916a91fe64e",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/14/e14.wits",
+      "bytes": 251325,
+      "sha256": "08fa094ff618ede25f75b10170d28e2de1129be3742ba6e30b6a9e5b027ade4f",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/14/final14.txt",
+      "bytes": 1410,
+      "sha256": "7d459f76fa9bc0d29362bf1f6e4e1933d2672c2fb0a256073d532c123804d167",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/14/c14.cert",
+      "bytes": 14812,
+      "sha256": "deb8e089834700e475ca106ddfc1d844071aa1258dea1e189eb0921a2fb485e1",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/15/e15.levels",
+      "bytes": 7702,
+      "sha256": "d9808378b8e83f6e5d4ece87ed95e4c110a2b83301ce54709021fb066a100b9e",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/15/e15.wits",
+      "bytes": 514570,
+      "sha256": "9a0da06b89d034b02704a6a9436135a59a7f269421a340268914ad2173c05657",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/15/final15.txt",
+      "bytes": 3971,
+      "sha256": "93f0850ad6f5258d3749077d11fd0cf7982ec8ba7208f005624a298628a67379",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/15/c15.cert",
+      "bytes": 26974,
+      "sha256": "95034968bbdb83d56ffb4948c2d96e58f087271b502e2ce8d49ecd106e0cf274",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/16/e16.levels",
+      "bytes": 14577,
+      "sha256": "75374d04316328d160056effc4bbfd4fd7389a8c4d73e373030c40c53200c1ad",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/16/e16.wits",
+      "bytes": 1013877,
+      "sha256": "4f48f8528b812555c246193d587a99c9b3c0a2297ffb7e679b6ca49685846676",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/16/final16.txt",
+      "bytes": 6675,
+      "sha256": "3aa408cac9c7b5a29626eee4a14f9df1ed245b763a70b82ff03daa689c038c88",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/16/c16.cert",
+      "bytes": 68238,
+      "sha256": "beb18a14dfccd07fc3c4fdb95a48a8417b82a994b1a4769dad941b4fbf91fc8c",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/17/e17.levels",
+      "bytes": 34393,
+      "sha256": "0424db6fed529997f4e1cfbcefc1df0a91b2536ddd27d2eee4ae99548b410f9a",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/17/e17.wits",
+      "bytes": 2142042,
+      "sha256": "db6905ef3df6a211f077470c51dd15eb944ffffe783440f2d289cbabba3c5a5f",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/17/final17.txt",
+      "bytes": 19279,
+      "sha256": "7b55bc5eaa2f1faf29e005cafcb2c8d73b72ece7833218f12de4b91f57817a0a",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/17/c17.cert",
+      "bytes": 154830,
+      "sha256": "be3635e3550d28dbf9cf474be5d6601ac815f5b037461f53df5815b691700885",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/18/e18.levels",
+      "bytes": 80070,
+      "sha256": "47a4fa8954fb9e8cf5ca3941b73f35b82423043462b49204df5594639a563bce",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/18/e18.wits",
+      "bytes": 4687889,
+      "sha256": "53d5e687e7c587b011d3e62c11ee55eb5fc21556cd8bfdf6792be014a99c1a2b",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/18/final18.txt",
+      "bytes": 44641,
+      "sha256": "7e53acf7641a8465460d5f9025b2e9f41a816ef966e0451c388f59ac4be12a84",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/18/c18.cert",
+      "bytes": 439082,
+      "sha256": "81574b0ed3dd61403ac3a937999455af63591133436c7f95d46e7b8ed9bc4238",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/19/e19.levels",
+      "bytes": 227548,
+      "sha256": "c1efa645adbd0b74063b58f00b8809fc34d7a1c1ba1ec4f2c6fd0db50f6cc5fd",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/19/e19.wits",
+      "bytes": 11231501,
+      "sha256": "542b875587904e54ce1162a669cfbd3e672956dc54381fea7bb4a7a7471c8ff0",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/19/final19.txt",
+      "bytes": 144282,
+      "sha256": "6e914f2c34b02034fc03378cd7d04f2b1a818a45174e05ca6a11a6844b54a1c2",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/19/c19.cert",
+      "bytes": 1197492,
+      "sha256": "2ce4b39e1ed98bf9b9eb7131872499a7ca2a35fbd2d60da7e284b0d7bbad3682",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/20/e20.levels",
+      "bytes": 687085,
+      "sha256": "ea9195d290c1c02e29ed44e6445ed75e6c21d3ae164bbb417c47cd2a22a816fb",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/20/e20.wits",
+      "bytes": 29335632,
+      "sha256": "f8ee30b6d13a4c1f9a0a38e9dbaa3e15ebf2c4bd39245a780a22c50257f52067",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/20/final20.txt",
+      "bytes": 450443,
+      "sha256": "49788528d723201f63ee67cebd5d1de6b016c88e99821edfc37e100c61d99eca",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/20/c20s.cert",
+      "bytes": 3731881,
+      "sha256": "481d8346d7f0f76d1cb5cd6d0bb47c3545626ef01b36257f4a9cadc1c6f8fadd",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/21/e21.levels",
+      "bytes": 2496166,
+      "sha256": "053c08167ccb767671af11e5ca718e3340c9b3317a414c6d6cc76459f3122d51",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/21/e21.wits",
+      "bytes": 88172028,
+      "sha256": "8c18edf5e582c233efd28c18b2f52ca9ac3ca4c4b2beba06c0e1ea05fe137dc7",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/21/final21.txt",
+      "bytes": 1775044,
+      "sha256": "eb62b7f1dee8f22e501bff47bfcabcefcabf25c9f945597b7dccb3681f9970ad",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/21/c21.cert",
+      "bytes": 13355796,
+      "sha256": "9c7a01353be18d2daaca1102e6f45b37ffe940921a90ea9b0966ce497df4ff52",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/22/e22.levels",
+      "bytes": 10103850,
+      "sha256": "de555f11ec9e4a7f8ac0f275188e9d5766302bc2c91de1ec87339c6acd1fe65d",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/22/e22.wits",
+      "bytes": 304064728,
+      "sha256": "59afef6a76424f0d1300e6cdc1ddad2175f1fbd71b3a03dc28d359a2bf48b46e",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/22/final22.txt",
+      "bytes": 7473304,
+      "sha256": "3ab6bc06c799e160a0c97f5fe37b0f96b7d764af752ed678508ba20cb801b593",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/22/c22s.cert",
+      "bytes": 52214155,
+      "sha256": "61bbc6685c9d114b8d47e0a201813ded7c4a75456621febf36f1e68e5efda755",
+      "asset": "orders-01-22.tar.zst"
+    },
+    {
+      "path": "orders/23/e23.levels",
+      "bytes": 47469331,
+      "sha256": "4a3879fd60fabca9083b1bfb69c17a77995a2e2b84beef8f5d22d74bdbf4d9ff",
+      "asset": "order-23.tar.zst"
+    },
+    {
+      "path": "orders/23/e23.wits",
+      "bytes": 1233599503,
+      "sha256": "8ec846c806029eb548ac092d31b0f59d012e3903051270c8665ae955d3dd3878",
+      "asset": "order-23.tar.zst"
+    },
+    {
+      "path": "orders/23/final23.txt",
+      "bytes": 36735470,
+      "sha256": "1eefcb7911a1edc9818493d6718b0c66bf27be012fe969a8da74d0d15489f4df",
+      "asset": "order-23.tar.zst"
+    },
+    {
+      "path": "orders/23/c23s.cert",
+      "bytes": 246325626,
+      "sha256": "587234edf830e14303dd498e7a799db5dfb8f0b1f11cf4905321567c1b07e1e5",
+      "asset": "order-23.tar.zst"
+    },
+    {
+      "path": "orders/23/c23k.cert",
+      "bytes": 246554715,
+      "sha256": "758cd9d55d9c76250b576e911c8df88f16be30014b27201baf9dca1eab64c8ca",
+      "asset": "order-23.tar.zst"
+    },
+    {
+      "path": "orders/24/e24.levels",
+      "bytes": 249415179,
+      "sha256": "458e77d6b532e16940e4e0f7da929a0fd9e4ea1799112dfc83ee5b5e9c2eebd5",
+      "asset": "order-24.tar.zst"
+    },
+    {
+      "path": "orders/24/final24.txt",
+      "bytes": 198721913,
+      "sha256": "5da48d111fdff22f9dfbdb261be0291c32083ac159c211cc11f70c458d8d03f7",
+      "asset": "order-24.tar.zst"
+    },
+    {
+      "path": "orders/24/c24all.cert",
+      "bytes": 1441812116,
+      "sha256": "a3f9237908b8d5e0982793578f1a0b54e56e77d0297796b486278a0925c027b0",
+      "asset": "order-24.tar.zst"
+    },
+    {
+      "path": "orders/24/e24.wits",
+      "bytes": 5818476040,
+      "sha256": "4cb402af0b174cb95f6bdfa3cad76c8e03d0b69503868f8e9b6953188082737f",
+      "asset": "e24.wits.zst"
+    },
+    {
+      "path": "obstructions/libstar.cert",
+      "bytes": 947894300,
+      "sha256": "2634de55ee8054702b28d1f7578d1d39947bebc47f1187c8cc5f5cf9f21621fb",
+      "asset": "libstar.cert.zst"
+    }
+  ]
+}
